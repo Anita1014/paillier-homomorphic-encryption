@@ -148,6 +148,7 @@ if __name__ == "__main__":
 
     print("\n--- Test 2: Query for 25 (Not in Set) ---")
     query_c = 25
+
     pk, enc_powers = client.prepare_query(query_c, len(dataset))
     response_R = server.compute_response(pk, enc_powers)
     client.check_response(response_R)
